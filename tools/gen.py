@@ -552,14 +552,14 @@ def readme():
     U = "Subeshan707"
     theme = f"bg_color=141a2e&title_color=8b8cf0&text_color=c9cde0&icon_color=8b8cf0&hide_border=true&border_radius=14"
     badge = lambda label, msg, logo, link: (
-        f'<a href="{link}"><img src="https://img.shields.io/badge/{label}-{msg}-5b5bd6?style=for-the-badge&labelColor=141a2e&logo={logo}&logoColor=8b8cf0" alt="{label.replace("_", " ")}"/></a>'
+        f'<a href="{link}"><img src="https://img.shields.io/badge/{label}-{msg}-5b5bd6?style=for-the-badge&labelColor=141a2e' + (f'&logo={logo}&logoColor=8b8cf0' if logo else '') + f'" alt="{label.replace("_", " ")}"/></a>'
     )
     badges = " ".join([
         badge("Portfolio", "subeshan.vercel.app", "vercel", SITE),
         badge("LinkedIn", "subeshan", "linkedin", "https://www.linkedin.com/in/subeshan/"),
         badge("Email", "say_hello", "gmail", "mailto:subeshan2005@gmail.com"),
         badge("LeetCode", "Subeshan", "leetcode", "https://leetcode.com/u/Subeshan/"),
-        badge("SkillRack", "profile", "codechef", "http://www.skillrack.com/profile/465202/a89dec1a4c57cf5e7cb4a2c536f28400c6825416"),
+        badge("SkillRack", "profile", "", "http://www.skillrack.com/profile/465202/a89dec1a4c57cf5e7cb4a2c536f28400c6825416"),
     ])
     div = '<img src="assets/divider.svg" width="100%" alt=""/>'
     cards = []
@@ -605,9 +605,6 @@ def readme():
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user={U}&background=141a2e&ring=8b8cf0&fire=8b8cf0&currStreakNum=f5f6fa&sideNums=f5f6fa&currStreakLabel=8b8cf0&sideLabels=c9cde0&dates=9aa3b8&stroke=2b3252&hide_border=true&border_radius=14" alt="Contribution streak"/>
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username={U}&theme=tokyonight" width="100%" alt="Contribution summary"/>
 </p>
 <p align="center">
   <img src="{snake}" width="100%" alt="A snake eating my contribution graph"/>
