@@ -1,35 +1,54 @@
-# 💫 About Me:
-🔭 I’m currently working on Web Development, AI-powered applications, Quantum Computing and innovative student projects<br>👯 I’m looking to collaborate on Open-source projects, web apps, and AI-driven solutions<br>🤝 I’m looking for help with Full-stack development, API integrations, and deployment<br>🌱 I’m currently learning Flutter, SEO, and advanced database systems<br>💬 Ask me about Web development, AI chatbots, databases, and creative project ideas<br>⚡ Fun fact I believe coffee + code = infinite creativity ☕💻
+<!-- Generated: animated, hand-built SVGs in /assets (Mist & Indigo, same design language as https://subeshan.vercel.app) -->
 
-![Profile views](https://komarev.com/ghpvc/?username=Subeshan707&color=blue) 
+<a href="https://subeshan.vercel.app"><img src="assets/hero.svg" width="100%" alt="Subeshan Cobalakirouchenin — Web &amp; AI Developer. Open to internships, 2026."/></a>
 
-# 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subeshan/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:subeshan2005@gmail.com)[![LeetCode](https://img.shields.io/badge/LeetCode-000000?logo=leetcode&logoColor=white)](https://leetcode.com/u/Subeshan/)
- [![SkillRack](https://img.shields.io/badge/SkillRack-%23007ACC.svg?logoColor=white)](http://www.skillrack.com/profile/465202/a89dec1a4c57cf5e7cb4a2c536f28400c6825416)
-<br></br>
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat&logo=flask&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=flat&logo=apache&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=flat&logo=apache-tomcat&logoColor=black) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=flat&logo=cisco&logoColor=black) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=flat&logo=firefox&logoColor=#FF7139)
-<br></br>
-
-# 📊 GitHub Stats: 
-<br></br>
-<div align="center"> 
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Subeshan707&show_icons=true&theme=tokyonight&hide_border=true" height="170"/> 
-
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Subeshan707&layout=compact&theme=tokyonight&hide_border=true" height="170"/> 
-  </div> 
-<br></br>
-
-
-# ✍️ Dev Quote
-<br></br>
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+<a href="https://subeshan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-subeshan.vercel.app-5b5bd6?style=for-the-badge&labelColor=141a2e&logo=vercel&logoColor=8b8cf0" alt="Portfolio"/></a> <a href="https://www.linkedin.com/in/subeshan/"><img src="https://img.shields.io/badge/LinkedIn-subeshan-5b5bd6?style=for-the-badge&labelColor=141a2e&logo=linkedin&logoColor=8b8cf0" alt="LinkedIn"/></a> <a href="mailto:subeshan2005@gmail.com"><img src="https://img.shields.io/badge/Email-say_hello-5b5bd6?style=for-the-badge&labelColor=141a2e&logo=gmail&logoColor=8b8cf0" alt="Email"/></a> <a href="https://leetcode.com/u/Subeshan/"><img src="https://img.shields.io/badge/LeetCode-Subeshan-5b5bd6?style=for-the-badge&labelColor=141a2e&logo=leetcode&logoColor=8b8cf0" alt="LeetCode"/></a> <a href="http://www.skillrack.com/profile/465202/a89dec1a4c57cf5e7cb4a2c536f28400c6825416"><img src="https://img.shields.io/badge/SkillRack-profile-5b5bd6?style=for-the-badge&labelColor=141a2e&logo=codechef&logoColor=8b8cf0" alt="SkillRack"/></a>
+<img src="https://komarev.com/ghpvc/?username=Subeshan707&color=5b5bd6&style=for-the-badge&label=PROFILE+VIEWS&labelColor=141a2e" alt="Profile views"/>
 </p>
 
-# 📈 Contribution Graph
-<br></br>
+<img src="assets/about.svg" width="100%" alt="About me as a quantum circuit. Building: web apps, AI-powered tools and quantum ML experiments. Collab on: open-source, web apps and AI-driven solutions. Learning: Flutter, SEO and advanced database systems. Ask me about: web dev, AI chatbots, databases and project ideas. Fun fact: coffee + code = infinite creativity."/>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<img src="assets/stack.svg" width="100%" alt="Tech stack: React, Next.js, Node.js, Express, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS3, Socket.IO, PHP, Java, C, Python, PyTorch, TensorFlow, PennyLane, OpenCV, scikit-learn, YOLOv8, LangChain, Pandas, NumPy, Matplotlib, FastAPI, Flask, Flutter, Dart, Firebase, MySQL, PostgreSQL, MongoDB, AWS, AWS Bedrock, Vercel, Netlify, Render, Git, Linux, n8n, Vapi, Figma, Canva, Cisco, Apache Tomcat."/>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<h3 align="center">Selected work &nbsp;·&nbsp; <a href="https://subeshan.vercel.app/#work">all 9 projects with case studies ↗</a></h3>
+
+<p align="center"><a href="https://subeshan.vercel.app/work/cybersentinel-ai"><img src="assets/project-cybersentinel-ai.svg" width="49%" alt="CyberSentinel AI: Privacy-first phishing & fraud detector. Scans email, SMS, notifications, clipboard and QR codes in real time and masks personal data twice."/></a> <a href="https://subeshan.vercel.app/work/ai-voice-appointment-booking"><img src="assets/project-ai-voice-appointment-booking.svg" width="49%" alt="AI Voice Appointment Booking: A hospital voice agent that books, reschedules and cancels appointments in natural conversation; n8n automates everything after the call."/></a></p>
+<p align="center"><a href="https://subeshan.vercel.app/work/quantum-lung-cancer-detection"><img src="assets/project-quantum-lung-cancer-detection.svg" width="49%" alt="Quantum Lung-Cancer Detection: Hybrid quantum-classical network (PennyLane + ResNet-18) that detects lung cancer from CT scans, 12–22% above baseline models."/></a> <a href="https://subeshan.vercel.app/work/kindlejoy-ai"><img src="assets/project-kindlejoy-ai.svg" width="49%" alt="KindleJoy AI: An AI companion for children with autism: learning, emotion regulation, picture-based communication (AAC), routines and caregiver updates."/></a></p>
+<p align="center"><a href="https://subeshan.vercel.app/work/orbit-chat"><img src="assets/project-orbit-chat.svg" width="49%" alt="Orbit Chat: A full-stack real-time chat app with OTP login, WebRTC calls, media sharing and a built-in AI assistant."/></a> <a href="https://subeshan.vercel.app/work/safetyvision-ai"><img src="assets/project-safetyvision-ai.svg" width="49%" alt="SafetyVision AI: A YOLOv8 detector for space-station safety equipment at 77.64% mAP, with a desktop app and Falcon AI integration."/></a></p>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<img src="assets/hackathons.svg" width="100%" alt="Hackathons: 1st place LEO Summit Hackathon 2026, 4th place AI Ignite National Hackathon, Top 6 AI Agents Hackathon, pre-finalist Unisys UIP 16, finalist Xyntra Hackathon."/>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<h3 align="center">(04) — Live from GitHub</h3>
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Subeshan707&theme=tokyo-night&hide_border=true"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Subeshan707&show_icons=true&hide_rank=true&count_private=true&bg_color=141a2e&title_color=8b8cf0&text_color=c9cde0&icon_color=8b8cf0&hide_border=true&border_radius=14" height="170" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Subeshan707&layout=compact&langs_count=8&bg_color=141a2e&title_color=8b8cf0&text_color=c9cde0&icon_color=8b8cf0&hide_border=true&border_radius=14" height="170" alt="Top languages"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Subeshan707&background=141a2e&ring=8b8cf0&fire=8b8cf0&currStreakNum=f5f6fa&sideNums=f5f6fa&currStreakLabel=8b8cf0&sideLabels=c9cde0&dates=9aa3b8&stroke=2b3252&hide_border=true&border_radius=14" alt="Contribution streak"/>
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Subeshan707&theme=tokyonight" width="100%" alt="Contribution summary"/>
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Subeshan707/Subeshan707/output/snake.svg" width="100%" alt="A snake eating my contribution graph"/>
+</p>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=false" alt="Dev quote"/>
+</p>
+
+<a href="https://subeshan.vercel.app/#contact"><img src="assets/footer.svg" width="100%" alt="Let's talk — subeshan.vercel.app"/></a>
+
+<p align="center">
+<a href="https://subeshan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-subeshan.vercel.app-5b5bd6?style=for-the-badge&labelColor=141a2e&logo=vercel&logoColor=8b8cf0" alt="Portfolio"/></a> <a href="https://www.linkedin.com/in/subeshan/"><img src="https://img.shields.io/badge/LinkedIn-subeshan-5b5bd6?style=for-the-badge&labelColor=141a2e&logo=linkedin&logoColor=8b8cf0" alt="LinkedIn"/></a> <a href="mailto:subeshan2005@gmail.com"><img src="https://img.shields.io/badge/Email-say_hello-5b5bd6?style=for-the-badge&labelColor=141a2e&logo=gmail&logoColor=8b8cf0" alt="Email"/></a> <a href="https://leetcode.com/u/Subeshan/"><img src="https://img.shields.io/badge/LeetCode-Subeshan-5b5bd6?style=for-the-badge&labelColor=141a2e&logo=leetcode&logoColor=8b8cf0" alt="LeetCode"/></a> <a href="http://www.skillrack.com/profile/465202/a89dec1a4c57cf5e7cb4a2c536f28400c6825416"><img src="https://img.shields.io/badge/SkillRack-profile-5b5bd6?style=for-the-badge&labelColor=141a2e&logo=codechef&logoColor=8b8cf0" alt="SkillRack"/></a>
 </p>
