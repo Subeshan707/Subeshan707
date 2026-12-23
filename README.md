@@ -7,7 +7,7 @@
 <img src="https://komarev.com/ghpvc/?username=Subeshan707&color=5b5bd6&style=for-the-badge&label=PROFILE+VIEWS&labelColor=141a2e" alt="Profile views"/>
 </p>
 
-<img src="assets/about.svg" width="100%" alt="About me as a quantum circuit. Building: web apps, AI-powered tools and quantum ML experiments. Collab on: open-source, web apps and AI-driven solutions. Learning: Flutter, SEO and advanced database systems. Ask me about: web dev, AI chatbots, databases and project ideas. Fun fact: coffee + code = infinite creativity."/>
+<img src="assets/about.svg" width="100%" alt="About me at a glance: 9 projects shipped, 1st place LEO Summit 2026, 5 hackathon finals, 45 technologies. Now: building web apps, AI tools and quantum ML. Open to: open-source, web apps and AI-driven solutions. Learning: Flutter, SEO and advanced database systems. Ask me about: web dev, AI chatbots, databases and ideas. Fun fact: coffee + code = infinite creativity."/>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 

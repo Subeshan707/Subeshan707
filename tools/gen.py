@@ -256,81 +256,71 @@ def hero():
     save("hero.svg", s)
 
 
-# ---------------------------------------------------------------- about: a quantum circuit
+# ---------------------------------------------------------------- about: at a glance
 def about():
-    s = Svg(1000, 400, "About me, drawn as a quantum circuit")
-    blobs(s, [(950, 360, 170, SIG, 0.35, 15), (60, 40, 120, SIG_L, 0.18, 18)], blur=60)
-    section_head(s, "01", "ABOUT", "me, as a quantum circuit", right="5 QUBITS · MEASURED DAILY")
-
-    wires = [
-        ("build", "Building", "web apps, AI tools & quantum ML experiments"),
-        ("collab", "Collab on", "open-source, web apps & AI-driven solutions"),
-        ("learn", "Learning", "Flutter, SEO & advanced database systems"),
-        ("ask", "Ask me about", "web dev, AI chatbots, databases & ideas"),
-        ("fun", "Fun fact", "coffee + code = infinite creativity"),
-    ]
-    y0, gap, x0, x1, meas = 150, 46, 150, 430, 412
-    s.defs.append('<filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>')
+    s = Svg(1000, 410, "About me at a glance")
+    blobs(s, [(960, 380, 180, SIG, 0.32, 15), (40, 40, 120, SIG_L, 0.16, 18)], blur=60)
+    section_head(s, "01", "ABOUT", "a quick introduction", right="AT A GLANCE")
     s.css.append(
-        "@keyframes travel{0%{transform:translateX(0);opacity:0}8%{opacity:1}85%{opacity:1}100%{transform:translateX(DXpx);opacity:0}}".replace("DX", str(meas - 18 - x0))
-        + ".photon{animation:travel 2.8s cubic-bezier(.45,.05,.55,.95) infinite}"
-        "@keyframes needle{0%,100%{transform:rotate(-50deg)}50%{transform:rotate(50deg)}}"
-        "@keyframes reveal{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:translateX(0)}}"
-        ".out{animation:reveal .8s cubic-bezier(.2,.9,.2,1) both}"
-        "@keyframes bit{0%,49%{opacity:1}50%,100%{opacity:0}}@keyframes bit2{0%,49%{opacity:0}50%,100%{opacity:1}}"
-        "@keyframes flash{0%,70%,100%{opacity:0}78%{opacity:.9}}"
+        "@keyframes rise3{from{transform:translateY(110%)}to{transform:translateY(0)}}"
+        ".num{transform-box:fill-box;animation:rise3 1s cubic-bezier(.2,.9,.2,1) both}"
+        "@keyframes slide{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:translateX(0)}}"
+        ".row{animation:slide .8s cubic-bezier(.2,.9,.2,1) both}"
+        "@keyframes rule{from{transform:scaleX(0)}to{transform:scaleX(1)}}"
+        ".rule{transform-box:fill-box;transform-origin:left;animation:rule 1s cubic-bezier(.7,0,.2,1) both}"
+        "@keyframes vrule{from{transform:scaleY(0)}to{transform:scaleY(1)}}"
+        ".vrule{transform-box:fill-box;transform-origin:top;animation:vrule 1.2s cubic-bezier(.7,0,.2,1) .2s both}"
+        "@keyframes fadein{from{opacity:0}to{opacity:1}}"
     )
-    for i, (ket, lead, rest) in enumerate(wires):
-        y = y0 + i * gap
-        # |ket> label: bar + word + drawn angle bracket
-        kw = width("serif", ket, 24)
+    # Left: four headline numbers
+    stats = [("9", "projects shipped"), ("1ST", "LEO Summit 2026"), ("5", "hackathon finals"), ("45", "technologies")]
+    size = 64
+    cap = size * 1760 / 2048
+    for i, (num, label) in enumerate(stats):
+        cx = 44 + (i % 2) * 160
+        base = 132 + cap + (i // 2) * 128
+        s.defs.append(f'<clipPath id="n{i}"><rect x="{cx - 4}" y="{base - cap - 6:.0f}" width="150" height="{cap + 12:.0f}"/></clipPath>')
         s.add(
-            f'<path d="M 46 {y - 15} L 46 {y + 7}" stroke="{SIG_L}" stroke-width="1.6"/>',
-            s.t("serif", ket, 52, y + 3, 24, fill=PAPER),
-            f'<path d="M {54 + kw:.1f} {y - 15} L {61 + kw:.1f} {y - 4} L {54 + kw:.1f} {y + 7}" fill="none" stroke="{SIG_L}" stroke-width="1.6" stroke-linejoin="round"/>',
-            f'<path d="M {x0} {y - 4} L {meas - 17} {y - 4}" stroke="{PAPER}" stroke-opacity=".28" stroke-width="1.4"/>',
-            # classical double wire after measurement
-            f'<path d="M {meas + 17} {y - 6} L 470 {y - 6} M {meas + 17} {y - 2} L 470 {y - 2}" stroke="{SIG_L}" stroke-opacity=".6" stroke-width="1.1"/>',
+            f'<g clip-path="url(#n{i})">'
+            + s.t("anton", num, cx, base, size, fill=SIG_L if i == 1 else PAPER, cls="num", extra=f'style="animation-delay:{0.2 + i * 0.12:.2f}s"')
+            + "</g>",
+            f'<g style="animation:fadein .8s ease {0.6 + i * 0.12:.2f}s both">'
+            + s.t("inter", label.upper(), cx, base + 26, 11, fill=PAPER, weight=600, track=0.16, opacity=0.6)
+            + "</g>",
         )
-        # photon
-        s.add(f'<circle class="photon" cx="{x0}" cy="{y - 4}" r="4.5" fill="{SIG_L}" filter="url(#glow)" style="animation-delay:{i * 0.42:.2f}s"/>')
-        # measurement box with swinging needle
+    s.add(f'<path class="vrule" d="M 372 128 L 372 372" stroke="{PAPER}" stroke-opacity=".14" stroke-width="1"/>')
+
+    # Right: five rows, a soft highlight walks down them
+    rows = [
+        ("NOW", "Building web apps, AI tools & quantum ML"),
+        ("OPEN TO", "Open-source, web apps & AI-driven solutions"),
+        ("LEARNING", "Flutter, SEO & advanced database systems"),
+        ("ASK ME", "Web dev, AI chatbots, databases & ideas"),
+        ("FUN FACT", "coffee + code = infinite creativity"),
+    ]
+    x0, top, rh = 404, 128, 49
+    n = len(rows)
+    dur = n * 2.2
+    stops = []
+    for k in range(n):
+        a, b = k / n * 100, (k + 1) / n * 100
+        stops.append(f"{a:.2f}%,{b - 0.01:.2f}%{{transform:translateY({k * rh}px)}}")
+    s.css.append("@keyframes walk{" + "".join(stops) + f"100%{{transform:translateY(0)}}}}.walk{{animation:walk {dur}s steps(1) 1.6s infinite}}")
+    s.css.append("@keyframes glowp{0%,100%{opacity:.55}50%{opacity:1}}")
+    s.add(
+        f'<g class="walk" style="animation-name:walk"><g style="animation:fadein .6s ease 1.6s both">'
+        f'<rect x="{x0 - 12}" y="{top + 1}" width="{956 - x0 + 12}" height="{rh - 2}" rx="8" fill="{SIG}" fill-opacity=".16"/>'
+        f'<rect x="{x0 - 12}" y="{top + 12}" width="3" height="{rh - 24}" rx="1.5" fill="{SIG_L}" style="animation:glowp 2.2s ease-in-out infinite"/>'
+        "</g></g>"
+    )
+    for i, (label, text) in enumerate(rows):
+        y = top + i * rh
         s.add(
-            f'<rect x="{meas - 17}" y="{y - 19}" width="34" height="30" rx="5" fill="{INK2}" stroke="{PAPER}" stroke-opacity=".35"/>',
-            f'<path d="M {meas - 10} {y + 5} A 10 10 0 0 1 {meas + 10} {y + 5}" fill="none" stroke="{PAPER}" stroke-opacity=".7" stroke-width="1.4"/>',
-            f'<path d="M {meas} {y + 5} L {meas} {y - 9}" stroke="{SIG_L}" stroke-width="1.8" stroke-linecap="round" '
-            f'style="transform-origin:{meas}px {y + 5}px;animation:needle {2.2 + i * 0.3:.1f}s ease-in-out infinite"/>',
-            f'<rect x="{meas - 17}" y="{y - 19}" width="34" height="30" rx="5" fill="{SIG_L}" style="animation:flash 2.8s linear infinite;animation-delay:{i * 0.42:.2f}s" opacity="0"/>',
-        )
-        # flickering classical bit
-        s.add(
-            s.t("inter", "1", 480, y + 1, 13, fill=SIG_L, weight=600, extra=f'style="animation:bit {1.4 + i * 0.37:.2f}s steps(1) infinite"'),
-            s.t("inter", "0", 480, y + 1, 13, fill=SIG_L, weight=600, extra=f'style="animation:bit2 {1.4 + i * 0.37:.2f}s steps(1) infinite"'),
-        )
-        # output sentence
-        lw_ = width("inter", lead + " ", 15.5, weight_fudge=1.08)
-        s.add(
-            f'<g class="out" style="animation-delay:{0.6 + i * 0.35:.2f}s">',
-            s.t("inter", lead, 504, y + 1, 15.5, fill=SIG_L, weight=600),
-            s.t("inter", rest, 504 + lw_, y + 1, 15.5, fill=PAPER, opacity=0.88),
+            f'<path class="rule" d="M {x0 - 12} {y + rh} L 956 {y + rh}" stroke="{PAPER}" stroke-opacity=".1" stroke-width="1" style="animation-delay:{0.3 + i * 0.1:.2f}s"/>',
+            f'<g class="row" style="animation-delay:{0.5 + i * 0.14:.2f}s">',
+            s.t("inter", label, x0 + 4, y + rh / 2 + 4, 11, fill=SIG_L, weight=600, track=0.18),
+            s.t("inter", text, x0 + 126, y + rh / 2 + 5.5, 16, fill=PAPER, weight=500, opacity=0.92),
             "</g>",
-        )
-
-    # gates
-    def gate(x, y, label):
-        return (
-            f'<rect x="{x - 15}" y="{y - 19}" width="30" height="30" rx="5" fill="{SIG}"/>'
-            + s.t("inter", label, x, y + 2, 15, fill=PAPER, weight=600, anchor="middle")
-        )
-
-    wy = [y0 + i * gap - 4 for i in range(5)]
-    s.add(gate(195, wy[0] + 4, "H"), gate(195, wy[2] + 4, "H"), gate(195, wy[4] + 4, "H"), gate(355, wy[3] + 4, "Z"), gate(355, wy[0] + 4, "X"))
-    for cx, a, b in ((250, 0, 1), (300, 2, 3), (250, 4, 3)):
-        s.add(
-            f'<path d="M {cx} {wy[a]} L {cx} {wy[b]}" stroke="{SIG_L}" stroke-width="1.6"/>',
-            f'<circle cx="{cx}" cy="{wy[a]}" r="5" fill="{SIG_L}"/>',
-            f'<circle cx="{cx}" cy="{wy[b]}" r="10" fill="{INK}" stroke="{SIG_L}" stroke-width="1.6"/>',
-            f'<path d="M {cx - 10} {wy[b]} L {cx + 10} {wy[b]} M {cx} {wy[b] - 10} L {cx} {wy[b] + 10}" stroke="{SIG_L}" stroke-width="1.6"/>',
         )
     save("about.svg", s)
 
@@ -589,7 +579,7 @@ def readme():
 <img src="https://komarev.com/ghpvc/?username={U}&color=5b5bd6&style=for-the-badge&label=PROFILE+VIEWS&labelColor=141a2e" alt="Profile views"/>
 </p>
 
-<img src="assets/about.svg" width="100%" alt="About me as a quantum circuit. Building: web apps, AI-powered tools and quantum ML experiments. Collab on: open-source, web apps and AI-driven solutions. Learning: Flutter, SEO and advanced database systems. Ask me about: web dev, AI chatbots, databases and project ideas. Fun fact: coffee + code = infinite creativity."/>
+<img src="assets/about.svg" width="100%" alt="About me at a glance: 9 projects shipped, 1st place LEO Summit 2026, 5 hackathon finals, 45 technologies. Now: building web apps, AI tools and quantum ML. Open to: open-source, web apps and AI-driven solutions. Learning: Flutter, SEO and advanced database systems. Ask me about: web dev, AI chatbots, databases and ideas. Fun fact: coffee + code = infinite creativity."/>
 
 {div}
 
